@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Ordering Form</title>
+    <style>
+        body {
+            font-family: serif;
+            max-width: 650px;
+            margin: 20px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 2em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        label {
+            font-size: 1.2em;
+            font-weight: normal;
+        }
+        input[type="text"],
+        input[type="tel"],
+        input[type="email"],
+        select {
+            padding: 5px;
+            font-size: 1em;
+            margin-left: 10px;
+            margin-bottom: 10px;
+        }
+        input[type="text"],
+        input[type="email"] {
+            width: 350px;
+        }
+        input[type="tel"] {
+            width: 350px;
+        }
+        select {
+            width: 220px;
+            padding: 8px;
+        }
+        .contact-field {
+            margin-bottom: 8px;
+        }
+        .sauce-options {
+            margin-top: 10px;
+        }
+        .sauce-options label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 1.1em;
+        }
+        .toppings-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5px;
+            margin-top: 10px;
+        }
+        .toppings-grid label {
+            font-size: 1.1em;
+        }
+        textarea {
+            width: 340px;
+            height: 60px;
+            font-family: monospace;
+            padding: 5px;
+            margin-top: 10px;
+        }
+        button {
+            margin-top: 10px;
+            padding: 8px 20px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        table {
+            margin-top: 20px;
+            border-collapse: collapse;
+            border: 1px solid black;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            font-weight: bold;
+        }
+        .table-title {
+            font-size: 1.3em;
+            margin-top: 50px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pizza Ordering Form</h1>
+    
+    <form>
+        <h2>Contact Information</h2>
+        
+        <div class="contact-field">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="contact-field">
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+        </div>
+        
+        <div class="contact-field">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        
+        <h2>Select Pizza Size</h2>
+        
+        <label for="pizza-size">Pizza Size:</label>
+        <select id="pizza-size" name="pizza-size" required>
+            <option value="">--Select Size--</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+            <option value="xlarge">XLarge</option>
+        </select>
+        
+        <h2>Select Sauce</h2>
+        
+        <div class="sauce-options">
+            <label>
+                <input type="radio" name="sauce" value="marinara" required>
+                Marinara
+            </label>
+            <label>
+                <input type="radio" name="sauce" value="ranch" required>
+                Ranch
+            </label>
+            <label>
+                <input type="radio" name="sauce" value="no-sauce" required>
+                No Sauce
+            </label>
+        </div>
+        
+        <h2>Select Toppings</h2>
+        
+        <div class="toppings-grid">
+            <label>
+                <input type="checkbox" name="toppings" value="pepperoni">
+                Pepperoni
+            </label>
+            <label>
+                <input type="checkbox" name="toppings" value="sausage">
+                Sausage
+            </label>
+            <label>
+                <input type="checkbox" name="toppings" value="mushroom">
+                Mushroom
+            </label>
+            <label>
+                <input type="checkbox" name="toppings" value="pineapple">
+                Pineapple
+            </label>
+            <label>
+                <input type="checkbox" name="toppings" value="peppers">
+                Peppers
+            </label>
+            <label>
+                <input type="checkbox" name="toppings" value="onions">
+                Onions
+            </label>
+        </div>
+        
+        <h2>Additional Instructions</h2>
+        
+        <textarea name="instructions" placeholder="Add instructions"></textarea>
+        
+        <div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+    
+    <div class="table-title">List of My Favorite Games</div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Developer</th>
+                <th>Title</th>
+                <th>Year</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="3">Bungie</td>
+                <td>Halo</td>
+                <td>2001</td>
+            </tr>
+            <tr>
+                <td>Halo 2</td>
+                <td>2004</td>
+            </tr>
+            <tr>
+                <td>Halo 3</td>
+                <td>2007</td>
+            </tr>
+            <tr>
+                <td>Mojang</td>
+                <td>Minecraft</td>
+                <td>2011</td>
+            </tr>
+            <tr>
+                <td colspan="3">Count: 4</td>
+            </tr>
+        </tbody>
+    </table>
+    
+</body>
+</html>
